@@ -7,9 +7,9 @@ tags: [AI, productivity, writing, AI-slop, human, creativity]
 ---
 
 
-*If you can’t code yourself, you won’t get too far with vibe coding!*
 
-My blog explores my growing concern if we are losing the essence of human writing in the age of AI.
+*My blog explores my growing concern if we are losing the essence of human writing in the age of AI*
+
 I present “proudly hand-made’, my blog written entirely by me, by hand! Zero AI!
 
 ---
