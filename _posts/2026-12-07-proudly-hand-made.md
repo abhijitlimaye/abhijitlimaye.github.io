@@ -3,7 +3,7 @@ layout: single
 title: "Proudly hand-made"
 date: 2026-12-07
 categories: [development, coding, AI]
-tags: [vibe coding, chatGPT, flutter, productivity]
+tags: [AI, productivity, writing, AI-slop, human, creativity]
 ---
 
 
