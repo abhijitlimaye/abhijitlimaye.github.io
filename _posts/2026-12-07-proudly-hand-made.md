@@ -73,4 +73,4 @@ Just extrapolate this thought to any field where human ingenuity and creativity 
 
 That’s my blog! No automation was used to write this, except for the built-in spell checker!
 
-**Proudly made by hand! ** 
+## **Proudly made by hand! ** 
