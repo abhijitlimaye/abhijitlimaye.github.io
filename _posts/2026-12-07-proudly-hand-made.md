@@ -14,7 +14,7 @@ I present “proudly hand-made’, my blog written entirely by me, by hand! Zero
 
 ---
 
-## The age of factory-made products
+## Product factory
 
 Just a few years back when industrial automation was the norm in manufacturing, we had an explosion of products hitting the stores. All made with the same mechanical precision, identical and flawless. You could buy a soap bar for Rs. 30 and there will be 10 other brands selling theirs at around the same price. That was made possible because, industries would turn what was a manual process into robotic automation.
 We had the same soap bars, the same potato chips and the same clothes - machine made.
@@ -49,7 +49,7 @@ Our amusement has now squarely turned into an utter annoyance. Our brains have a
 # With that background established, let’s look at writing, which is the main topic of my blog
 
 
-### How did it all start? Our baby-steps to the giant leap
+### One small step for a man, a giant leap for the mankind
 
 Rewind to the days of OpenAI launching chatGPT. Early days. We are not sure what it could do. We do not know the full extent of its capabilities. We play with it. We take it for a spin.
 We would still write our own blog,own article or a technical design doc.
