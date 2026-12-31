@@ -1,12 +1,10 @@
 ---
 layout: single
-title: "2026: Musings on the year gone by"
+title: "2026: Musings on the Year Gone By"
 date: 2026-12-07
 categories: [YearInReview, AI, general]
 tags: [AI, productivity, writing, AI-slop, human, creativity]
 ---
-
-# 2026: Musings on the Year Gone By
 
 
 When I was in leadership roles, I had this practice of writing the “Year in Review”, reflecting on the achievements of the teams. It was a good opportunity to celebrate our successes as a team. A year could be a long time and things can be easily forgotten in our daily now-and-here operations. (in my opinion, a highly recommended practice for anyone in leadership roles)
